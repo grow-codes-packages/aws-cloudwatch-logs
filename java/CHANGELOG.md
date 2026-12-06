@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/aws-cloudwatch-logs/compare/java-v0.2.0...java-v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **java:** Bump the java group across 1 directory with 2 updates ([#27](https://github.com/grow-codes-packages/aws-cloudwatch-logs/issues/27)) ([6de5ec8](https://github.com/grow-codes-packages/aws-cloudwatch-logs/commit/6de5ec892e1de1e6cfccb8fbbf07737533e24a2f))
+
 ## [0.2.0](https://github.com/grow-codes-packages/aws-cloudwatch-logs/compare/java-v0.1.2...java-v0.2.0) (2026-11-20)
 
 
