@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/aws-cloudwatch-logs/compare/typescript-v0.2.0...typescript-v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **typescript:** Bump cross-spawn from 7.0.6 to 7.1.2 in /typescript ([#30](https://github.com/grow-codes-packages/aws-cloudwatch-logs/issues/30)) ([fc0a912](https://github.com/grow-codes-packages/aws-cloudwatch-logs/commit/fc0a91211baf1d795d1231c597f6cef018a03ee7))
+* **typescript:** Bump the typescript group across 1 directory with 7 updates ([#29](https://github.com/grow-codes-packages/aws-cloudwatch-logs/issues/29)) ([c8c55f8](https://github.com/grow-codes-packages/aws-cloudwatch-logs/commit/c8c55f88cbe654d23ff780b3a2c7e8c0be840b6a))
+
 ## [0.2.0](https://github.com/grow-codes-packages/aws-cloudwatch-logs/compare/typescript-v0.1.1...typescript-v0.2.0) (2026-11-20)
 
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/aws-cloudwatch-logs/compare/python-v0.2.0...python-v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **python:** Update boto3 requirement from &lt;1.44.2,&gt;=1.40.46 to &gt;=1.40.46,&lt;1.44.14 in /python in the python group across 1 directory ([#20](https://github.com/grow-codes-packages/aws-cloudwatch-logs/issues/20)) ([0ff6845](https://github.com/grow-codes-packages/aws-cloudwatch-logs/commit/0ff6845dc256420cecdec99887bdb3639732d75e))
+
 ## [0.2.0](https://github.com/grow-codes-packages/aws-cloudwatch-logs/compare/python-v0.1.2...python-v0.2.0) (2026-11-20)
 
 

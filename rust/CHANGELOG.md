@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/aws-cloudwatch-logs/compare/rust-v0.2.0...rust-v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **rust:** Bump the rust group across 2 directories with 6 updates ([#28](https://github.com/grow-codes-packages/aws-cloudwatch-logs/issues/28)) ([ea4626e](https://github.com/grow-codes-packages/aws-cloudwatch-logs/commit/ea4626e8c9a7d6bee2b00992662ce7bffc804669))
+
 ## [0.2.0](https://github.com/grow-codes-packages/aws-cloudwatch-logs/compare/rust-v0.1.2...rust-v0.2.0) (2026-11-20)
 
 

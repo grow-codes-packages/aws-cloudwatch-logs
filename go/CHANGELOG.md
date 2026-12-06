@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/aws-cloudwatch-logs/compare/go/v0.2.0...go/v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **go:** Bump the go group across 1 directory with 7 updates ([#31](https://github.com/grow-codes-packages/aws-cloudwatch-logs/issues/31)) ([307cb3f](https://github.com/grow-codes-packages/aws-cloudwatch-logs/commit/307cb3f7d8065e083017ae5ccbf49f12b21865c9))
+
 ## [0.2.0](https://github.com/grow-codes-packages/aws-cloudwatch-logs/compare/go/v0.1.1...go/v0.2.0) (2026-11-20)
 
 
