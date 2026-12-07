@@ -93,7 +93,7 @@
     <!-- service-owned properties (versions of the service's own dependencies) -->
     <!-- @sdk-kit:keep properties -->
     <!-- AWS SDK for Java v2 (SPEC section 2.3 "Cloud SDK services") -->
-    <awssdk.version>2.59.11</awssdk.version>
+    <awssdk.version>2.59.13</awssdk.version>
     <!-- @sdk-kit:endkeep -->
   </properties>
 
